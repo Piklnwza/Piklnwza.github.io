@@ -1,3 +1,4 @@
+## Acceptable Risk
 ## นิยามตาม CISSP Glossary
 - A suitable level of risk commensurate with the potential benefits of the organization’s operations as determined by senior management.
 
