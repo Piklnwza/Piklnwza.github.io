@@ -103,16 +103,3 @@ _____________________________.......,,,,,,,,,,,,,,,............___-===-.-===-,,.
 ,,,,,,,,,,,,-----------------=============----------------------------------------------------------
   </pre>
 </div>
-.ascii-container {
-  width: 100%;
-  overflow-x: auto;
-}
-
-.ascii-art {
-  font-family: "Courier New", monospace;
-  font-size: 10px;
-  line-height: 10px;
-  white-space: pre;
-  width: max-content;
-  margin: 0 auto;
-}
