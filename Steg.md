@@ -2,7 +2,8 @@ Nattanan Hantawibur
 
 ![I'm prove myself](./images/Nattanan_CM_Shiv.png)
 
-
+<div class="ascii-container">
+  <pre class="ascii-art">
 4444444444444444544444455554444444455555555555555555555555555556666665555555555555555555555555554444
 $9999999999999999$$$$$$9999999999$$$$$$$$$$$$WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW$$$$$$
 $9999999999999999999999999999999$$$$$$$$$$$$$WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW$$$$$$$
@@ -100,3 +101,18 @@ _____________________________.......,,,,,,,,,,,,,,,............___-===-.-===-,,.
 ,,,,,,,,,,-----------------=================--------------------------------------------------------
 ,,,,,,,,,,,,----------------===============---------------------------------------------------------
 ,,,,,,,,,,,,-----------------=============----------------------------------------------------------
+  </pre>
+</div>
+.ascii-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ascii-art {
+  font-family: "Courier New", monospace;
+  font-size: 10px;
+  line-height: 10px;
+  white-space: pre;
+  width: max-content;
+  margin: 0 auto;
+}
