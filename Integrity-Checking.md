@@ -68,7 +68,7 @@ sha256sum nattanan.txt
 
 <!-- ใส่ path ของไฟล์ภาพตรงนี้ -->
 
-![ผลการทดลองตรวจสอบ File Integrity ด้วยคำสั่ง sha256sum]()
+![ผลการทดลองตรวจสอบ File Integrity ด้วยคำสั่ง sha256sum](./images/SCP.png)
 
 ## 4. สรุปผลการทดลอง
 
